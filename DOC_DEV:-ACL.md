@@ -1,24 +1,19 @@
-Cada subsistema possui uma validação do perfil do usuário atualmente logado com um método estático correspondente na Model User.php
+> Cada subsistema possui uma validação do perfil do usuário atualmente logado com um método estático correspondente na Model User.php
 
 ***
 
 Atualmente implementados:
 
-* public static function verify_login()
+* **public static function verify_login()**
     Arquivo: route_site_cart.php
     Exemplo:
-             $app->get('/checkout', function(){
-             User::verify_login();
-             [...]
-* public static function verify_admin_login()
+             `$app->get('/checkout', function(){`
+             `User::verify_login();`
+             `[...]`
+* **public static function verify_admin_login()**
     Arquivo: route_crud_products.php
     Exemplo: 
-             $app->get('/admin/products/all',function(){
-             User::verify_admin_login();
-             [...] 
-
-
-
-Arquivo: route_site_cart.php
-
+            ` $app->get('/admin/products/all',function(){`
+             `User::verify_admin_login();`
+             `[...] `
 
