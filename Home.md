@@ -1,4 +1,4 @@
-A arquitetura do sistema é composta por três itens e inspirada no padrão MVC
+A arquitetura do sistema é composta por quatro camadas e inspirada no MVC
 
 ### CONTROLLERS
 
