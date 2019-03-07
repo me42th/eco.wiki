@@ -7,7 +7,7 @@ Atualmente implementados:
 * **public static function verify_login()** <br>
 **Exemplo:**
              `$app->get('/checkout', function(){`
-             `User::verify_login();`
+             `User::verify_login();`<br>
              `[...]`    
 **Arquivo:** route_site_cart.php
     
@@ -15,7 +15,7 @@ Atualmente implementados:
    **Exemplo:**
             ` $app->get('/admin/products/all',function(){`
              `User::verify_admin_login();`
-             `[...] `
+             `[...] `<br>
    **Arquivo:** route_crud_products.php
 
 
