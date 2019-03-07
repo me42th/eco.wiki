@@ -8,6 +8,8 @@ Para validar os inputs você deve realizar as configurações abaixo:
 **[C]** Declarar quais campos serão validados <br>
 **[D]** Quais regras aplico a cada campo <br>
 **[E]** Configurar a validação de um dado campo <br>
+**[F]** Criar função validate <br>
+
 
 **[A]**`use \main\Validate;  `  <br>
 <br>
