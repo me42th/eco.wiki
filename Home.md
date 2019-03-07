@@ -14,14 +14,14 @@ A arquitetura do sistema é composta por:
 **Responsabilidade:** encapsular os dados de uma determinada entidade, fornecer acesso a informação para a controller, acessar o banco de dados, configurar a validação dos campos, emitir exceptions caso aja inconformidade com as informações recebidas <br>
 **Framework:** nenhum <br>
 
-* Views:
+## Views:
 
 **Nome:** [FUNCIONALIDADE].html <br>
 **Localização:** views/[SISTEMA] <br>
 **Responsabilidade:** Exibir mensagens de erro enviadas pela controller, renderizar html dinâmicamente de acordo com os dados enviados pela controller, carregar arquivos js especificados pela controller <br>
 **Framework:** rain <br>
 
-* Apoio:
+## Apoio:
 
 **Nome:** [SERVIÇO].php <br>
 **Localização:** vendor/main/php-classes/src <br>
