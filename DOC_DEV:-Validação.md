@@ -63,22 +63,17 @@ Para validar os inputs você deve realizar as configurações abaixo:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`]`<br>
                     `];`<br>
 
-**[F]**    
-public static function validate($data,$id[ENTIDADE] = null){
-        //CASO SEJA UM UPDATE REMOVE OS CAMPOS NÃO FORAM MODIFICADOS
-        //PARA NÃO CONFLITAR COM A REGRA UNIQUE
-        //PARA ISSO OCORRER O VALOR DO SEGUNDO ARGUMENTO DEVE SER INFORMADO 
-        if(isset($id[ENTIDADE])){
-            $data_from_db = [ENTIDADE]::find($id[ENTIDADE]);
-            foreach($data as $key => $value){
-                if($value == $data_from_db[$key])
-                    unset($data[$key]);
-            }
-        }
-        
-        $validator = new Validate([ENTIDADE]::RULES);        `
-        $validator->you_shall_not_pass($data);
-    }
+    
+**[F]**`public static function validate($data,$id[ENTIDADE] = null){`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`if(isset($id[ENTIDADE])){`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$data_from_db = [ENTIDADE]::find($id[ENTIDADE]);`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`foreach($data as $key => $value){`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`if($value == $data_from_db[$key]) unset($data[$key]);`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>        
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$validator = new Validate([ENTIDADE]::RULES);        ``
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$validator->you_shall_not_pass($data);`
+`}`
 
 ### Exemplo:
 
