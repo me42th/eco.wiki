@@ -1,13 +1,13 @@
 A arquitetura do sistema é composta por:
 
-* Controllers
+* Controllers:
 
 Nome: route_[SISTEMA]_[FUNCIONALIDADE].php
 Localização: pasta raiz do projeto
 Responsabilidade: gerenciar rotas, acionar classes ultilitárias, transmitir informação entre as partes do sistema, garantir a validação dos campos recebidos, determinar quais códigos js serão carregados pela view
 Framework: Slim
 
-* Models
+* Models:
 
 Nome: [ENTIDADE].php
 Localização: vendor/main/php-classes/src/Model
