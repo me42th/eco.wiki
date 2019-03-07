@@ -1,4 +1,4 @@
-A arquitetura do sistema é composta por:
+A arquitetura do sistema é composta por três itens e inspirada no padrão MVC
 
 ### CONTROLLERS
 
