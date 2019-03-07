@@ -4,7 +4,7 @@
 
 Atualmente implementados:
 
-* **public static function verify_login()**
+* **public static function verify_login()** <br>
     Arquivo: route_site_cart.php
     Exemplo:
              `$app->get('/checkout', function(){`
