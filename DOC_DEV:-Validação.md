@@ -2,6 +2,7 @@ Para validar os inputs você deve realizar as configurações abaixo:
 
 
 ### MODEL
+<br><br>
 **[A]** Importar a classe validate <br>
 **[B]** Criar uma constante para declarar as regras de validação <br>
 **[C]** Declarar quais campos serão validados <br>
@@ -62,7 +63,8 @@ Para validar os inputs você deve realizar as configurações abaixo:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`]`<br>
                     `];`<br>
 
-    public static function validate($data,$id[ENTIDADE] = null){
+**[F]**    
+public static function validate($data,$id[ENTIDADE] = null){
         //CASO SEJA UM UPDATE REMOVE OS CAMPOS NÃO FORAM MODIFICADOS
         //PARA NÃO CONFLITAR COM A REGRA UNIQUE
         //PARA ISSO OCORRER O VALOR DO SEGUNDO ARGUMENTO DEVE SER INFORMADO 
@@ -78,7 +80,7 @@ Para validar os inputs você deve realizar as configurações abaixo:
         $validator->you_shall_not_pass($data);
     }
 
-### CONTROLLER
+### Exemplo:
 
 `$app->post('/[FUNCIONALIDADE]',function(){`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`try{`<br>
