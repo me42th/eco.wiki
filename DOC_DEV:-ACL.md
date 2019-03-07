@@ -12,10 +12,10 @@ Atualmente implementados:
 **Arquivo:** route_site_cart.php
     
 * **public static function verify_admin_login()**<br>
-   ** Exemplo: **
+   **Exemplo:**
             ` $app->get('/admin/products/all',function(){`
              `User::verify_admin_login();`
              `[...] `
-   ** Arquivo:** route_crud_products.php
+   **Arquivo:** route_crud_products.php
 
 
