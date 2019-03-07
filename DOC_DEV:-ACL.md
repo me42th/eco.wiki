@@ -4,14 +4,14 @@
 
 Atualmente implementados:
 
-* **public static function verify_login()** <br>
+* **public static function verify_login()** <br><br>
 **Exemplo:**<br>
              `$app->get('/checkout', function(){`<br>
              `User::verify_login();`<br>
              `[...]`<br>    
 **Arquivo:** route_site_cart.php
     
-* **public static function verify_admin_login()**<br>
+* **public static function verify_admin_login()**<br><br>
    **Exemplo:**<br>
             ` $app->get('/admin/products/all',function(){`<br>
              `User::verify_admin_login();`<br>
