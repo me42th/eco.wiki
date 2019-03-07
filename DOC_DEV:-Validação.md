@@ -54,16 +54,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`]`<br>
                     `];`<br>
 
-    public static function validate($data,$iduser = null){
-        
-         if(isset($iduser)){
-            $data_from_db = USER::find($iduser);
+    public static function validate($data,$id[ENTIDADE] = null){
+        //CASO SEJA UM UPDATE REMOVE OS CAMPOS NÃO FORAM MODIFICADOS
+        //PARA NÃO CONFLITAR COM A REGRA UNIQUE
+        //PARA ISSO OCORRER O VALOR DO SEGUNDO ARGUMENTO DEVE SER INFORMADO 
+        if(isset($id[ENTIDADE])){
+            $data_from_db = [ENTIDADE]::find($iduser);
             foreach($data as $key => $value){
                 if($value == $data_from_db[$key])
                     unset($data[$key]);
             }
         }
         
-        $validator = new Validate(User::RULES);        `
+        $validator = new Validate([ENTIDADE]::RULES);        `
         $validator->you_shall_not_pass($data);
     }
+
+### CONTROLLER
