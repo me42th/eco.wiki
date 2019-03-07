@@ -1,3 +1,6 @@
+> Classe responsável: Validate.php
+> Categoria: Apoio
+
 ### MODEL
 
 `use \main\Validate;`<br>
