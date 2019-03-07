@@ -12,7 +12,7 @@ Atualmente implementados:
              `[...]`   
     
 * **public static function verify_admin_login()**<br><br>
-**Arquivo:** route_crud_products.php
+**Arquivo:** route_crud_products.php<br>
 **Exemplo:**<br>
             ` $app->get('/admin/products/all',function(){`<br>
              `User::verify_admin_login();`<br>
