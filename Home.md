@@ -1,1 +1,1 @@
-Welcome to the eco wiki!
+Documentação do framework opensource ECO para Lojas Virtuais  
