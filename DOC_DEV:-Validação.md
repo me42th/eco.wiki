@@ -59,7 +59,7 @@
         //PARA NÃO CONFLITAR COM A REGRA UNIQUE
         //PARA ISSO OCORRER O VALOR DO SEGUNDO ARGUMENTO DEVE SER INFORMADO 
         if(isset($id[ENTIDADE])){
-            $data_from_db = [ENTIDADE]::find($iduser);
+            $data_from_db = [ENTIDADE]::find($id[ENTIDADE]);
             foreach($data as $key => $value){
                 if($value == $data_from_db[$key])
                     unset($data[$key]);
@@ -71,3 +71,16 @@
     }
 
 ### CONTROLLER
+
+$app->post('/[FUNCIONALIDADE]',function(){
+    try{
+        [ENTIDADE]::validate($_POST);
+        User::create_user($_POST);
+        MSN::set_success_msg('[ENTIDADE] CRIADA COM SUCESSO');
+        header("Location: /[URL]");
+    }catch(\Exception $ex){
+        MSN::set_error_msg($ex->getMessage());
+        header("Location: /[URL]");
+    }
+    exit;
+});
