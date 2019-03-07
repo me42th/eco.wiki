@@ -1,4 +1,4 @@
-A arquitetura do sistema é composta por quatro camadas e inspirada no MVC
+A ARQUITETURA É COMPOSTA DE QUATRO CAMADAS E INSPIRADA NO PADRÃO MVC
 ***
 
 
