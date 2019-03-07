@@ -76,7 +76,7 @@
 ### CONTROLLER
 
 `$app->post('/[FUNCIONALIDADE]',function(){`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;try{`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`try{`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ENTIDADE]::validate($_POST);`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`User::create_user($_POST);`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MSN::set_success_msg('[ENTIDADE] CRIADA COM SUCESSO');`<br>
