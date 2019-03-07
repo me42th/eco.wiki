@@ -1,5 +1,5 @@
-> **CLASSE RESPONSÁVEL: VALIDATE.PHP** <br>
-> **CATEGORIA: APOIO**
+Para validar os inputs você deve realizar as configurações abaixo:
+
 
 ### MODEL
 Para poder validar os campos de uma entidade preciso **[A]** importar a classe validate na model da mesma. Devo informar quais as regras e para quais campos atraves de uma constante **[B]**, e nesta informo quais campos serão validados **[C]** ,quais regras **[D]** e como deve ser aplicada a regra **[E]** <br><br>
