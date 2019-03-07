@@ -1,0 +1,1 @@
+Esta wiki é o Code Style Guide para este projeto
