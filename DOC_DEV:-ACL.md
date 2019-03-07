@@ -9,7 +9,7 @@ Atualmente implementados:
 **Exemplo:**<br>
              `$app->get('/checkout', function(){`<br>
              `User::verify_login();`<br>
-             `[...]`<br>    
+             `[...]`   
     
 * **public static function verify_admin_login()**<br><br>
 **Arquivo:** route_crud_products.php<br>   
