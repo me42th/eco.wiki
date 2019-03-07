@@ -21,7 +21,7 @@ Localização: views/[SISTEMA]
 Responsabilidade: Exibir mensagens de erro enviadas pela controller, renderizar html dinâmicamente de acordo com os dados enviados pela controller, carregar arquivos js especificados pela controller
 Framework: rain
 
-* Classes de apoio
+* Apoio:
 
 Nome: [SERVIÇO].php
 Localização: vendor/main/php-classes/src
