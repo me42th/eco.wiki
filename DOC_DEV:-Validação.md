@@ -1,4 +1,4 @@
-> Classe responsável: Validate.php
+> Classe responsável: Validate.php <br>
 > Categoria: Apoio
 
 ### MODEL
