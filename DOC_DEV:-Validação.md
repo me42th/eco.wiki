@@ -2,11 +2,11 @@ Para validar os inputs você deve realizar as configurações abaixo:
 
 
 ### MODEL
-**[A]** Importar a classe validate na model da mesma. 
-**[B]** Criar uma constante para declarar as regras de cada campo 
-**[C]** Declarar quais campos precisam de validação 
-**[D]** Quais regras aplico a cada campo 
-**[E]** Configurar a validação de um dado campo
+**[A]** Importar a classe validate na model da mesma <br>
+**[B]** Criar uma constante para declarar as regras de cada campo <br>
+**[C]** Declarar quais campos precisam de validação <br>
+**[D]** Quais regras aplico a cada campo <br>
+**[E]** Configurar a validação de um dado campo <br>
 
 **[A]**`use \main\Validate;  `  <br>
 <br>
