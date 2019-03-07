@@ -75,15 +75,15 @@
 
 ### CONTROLLER
 
-`$app->post('/[FUNCIONALIDADE]',function(){`
-    `try{`
-        `[ENTIDADE]::validate($_POST);`
-        `User::create_user($_POST);`
-        `MSN::set_success_msg('[ENTIDADE] CRIADA COM SUCESSO');`
-        `header("Location: /[URL]");`
-    `}catch(\Exception $ex){`
-        `MSN::set_error_msg($ex->getMessage());`
-        `header("Location: /[URL]");`
-    `}`
-    `exit;`
+`$app->post('/[FUNCIONALIDADE]',function(){`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;try{`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[ENTIDADE]::validate($_POST);`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`User::create_user($_POST);`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MSN::set_success_msg('[ENTIDADE] CRIADA COM SUCESSO');`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`header("Location: /[URL]");`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`}catch(\Exception $ex){`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MSN::set_error_msg($ex->getMessage());`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`header("Location: /[URL]");`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`exit;`<br>
 `});`
